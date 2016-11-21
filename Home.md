@@ -1,21 +1,24 @@
 Welcome to the Armory wiki!
 
-User
+##User
 Plz visit the actual wiki for users
 
-Mod developer
+##Mod developer
 Bellow are some page that might help understand the internal working of the mod
 
-Content Developer
+* TODO add pages
+
+##Content Developer
 Bellow are links for information on how to write json content files to load content into armory
-Basics
-Ammo
-AmmoTypes
-Clips
-Guns
-Meele Weapons
-Upgrades
-Effects
-Audio
-Rendering
-Textures
+
+* Basics
+* Ammo
+* Ammo types
+* Clips
+* Guns
+* Melee Weapons
+* Upgrades
+* Effects
+* Audio
+* Rendering
+* Textures
