@@ -16,6 +16,15 @@ All files support setting an author and support url. You can set this up by addi
 ##Contents
 Files can contain an unlimited amount of content types. However, it is recommended that each file only contains information about a single set of content. For example, if you were implementing a musket the file could contain the musket, it's ammo type, a few types of ammo for it, audio data, texture data, and rendering data.
 
+##Repeat types
+If a file contains more than one type you need to append an index number to each key. This way the gson lib that loads the json files does not override each key with the newest loaded version.
+
+"Key:#"
+
+Example: "ammo:0", "ammo:1", "ammo:2"
+
+The number used in the above does nothing more than act as a placeholder to prevent over ride. Honestly, you can actually place anything after the ':' value.
+
 ##Loading content
 Content can be loaded by placing it inside of the config/bbm/json folder for testing. However, no assets will be loaded from this file due to limitations of the code at the moment. This may change in the future but is unlikely.
 
