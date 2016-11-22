@@ -8,10 +8,10 @@ The structure of any file needs to hold to .json file standards this includes ha
 ##Author Tag
 All files support setting an author and support url. You can set this up by adding an entry to each file using the following formate
 
-"author":{
-    "name":"Your name, or organization name",
-    "url": "web site where people can get support"
-}
+* "author":{
+*    "name":"Your name, organization name, team name, author list, or just the package name",
+*    "site": "web site where people can get support"
+* }
 
 ##Contents
 Files can contain an unlimited amount of content types. However, it is recommended that each file only contains information about a single set of content. For example, if you were implementing a musket the file could contain the musket, it's ammo type, a few types of ammo for it, audio data, texture data, and rendering data.
