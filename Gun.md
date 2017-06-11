@@ -29,6 +29,15 @@ Reload type is how the weapon is reloaded by the user.
     "reloadTime": TimeInTicksToReload
   }
 ```
+1. Name - translation key of the weapon, should be unique to your mod/package. Will be prefixed by mod ID and type.
+2. gunType - does not affect the weapon logic. Is used by other tools to help ID and determine how the weapon should be used. Will affect AI logic later down the road and side arm logic.
+3. ID - unique ID to reference the weapon and save it to the world.
+4. ammoType - type of ammo used by the weapon. Ex. 9mm, 5.56, .308, .22L, 12g, 20mm, HE 120mm
+5. reloadType - how does the gun reload, see reload types for options
+6. fallOff - optional, how much accuracy does the weapon lose per meter of travel
+7. mass - optional, how much does the weapon weight (unloaded no upgrades) in grams
+8. rateOfFire - how many rounds can the weapon fire in a minute, ignoring clip size
+9. reloadTime - how long does it take in ticks to reload the weapon, 20 ticks equal a second
 
 # Format Rendering
 ```json 
