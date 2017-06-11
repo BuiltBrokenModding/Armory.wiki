@@ -16,4 +16,26 @@ Reload type is how the weapon is reloaded by the user.
 * Belt - same as a clip but has slightly different handling and will accept clips additional
 
 ##Format
-* TODO add format
+```json 
+"gun": {
+    "name": "translationName",
+    "gunType": "typeOfGun",
+    "ID": "modName:uniqueGunName",
+    "ammoType": "idOfAmmo",
+    "reloadType": "howTheGunReloads",
+    "fallOff": "lossInAccuracyByDistance",
+    "mass": WeightOfGunInGrams,
+    "rateOfFire": NumberOfRoundsPerMin,
+    "reloadTime": TimeInTicksToReload
+  }
+```
+
+##Format Rendering
+```json 
+
+"render": {
+    "contentID": "idOfGun",
+    "type": "gun",
+    "states": [ .... states ....] }
+
+```
