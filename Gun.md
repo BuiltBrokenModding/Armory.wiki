@@ -39,3 +39,27 @@ Reload type is how the weapon is reloaded by the user.
     "states": [ .... states ....] }
 
 ```
+states are different positions the weapon can be in for rendering. This can be 1st person, 3rd person, entity, etc. It also includes sub-states such as an empty weapon, no round chambered, aimed, fired from the hip, lowered, and much more.
+
+See VoltzEngine wiki on how to implement states.
+
+###List of states
+* item.inventory
+* item.equipped
+* item.first
+* item.entity
+
+If any of these states is not provided a tempory render will be used.
+
+Keep in mind most of the state system only works with 3D models. However, 2D textures can still be used but include no customization such as scale, rotation, and position. 
+
+###List of sub-states
+Add .gun.stateName to the end of any normal state
+* aimed or sighted - aimed, default is fire from the hip
+* empty - nothing loaded in the gun, chamber & clip
+* lowered - lowered aiming at the ground
+* chamber.none - no round chambered with bolt back
+* clip.none - no clip loaded
+* clip.empty - clip is loaded but empty
+
+If one of these states is not included the default state will be rendered. It is idea to at least include an aimed and unaimed state for players. As most 3D weapons do not render well without extra changes. 
