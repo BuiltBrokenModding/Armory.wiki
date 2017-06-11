@@ -1,12 +1,12 @@
 Gun data is not actually the weapon itself as the Armory mod will create a new weapon instance per ItemStack. Rather data loaded describes all weapons of the same name. So make sure when creating data to give an average and generic take on the weapon. As modifications and upgrades can be implemented to make the weapon more specific.
 
-##Requirements
-Gun data requires that an ammo type be generated in order to accept ammo correctly. You will also need to create a least one ammo type for the weapon to be load. As well a clip type will need to be created if the weapon is not a breach or front loaded weapon.
+# Requirements
+Gun data requires that an ammo type be generated in order to accept ammo correctly. You will also need to create a least one ammo item for the weapon to be load. As well a clip type will need to be created if the weapon is not a breach or front loaded weapon.
 
-##Clips
+# Clips
 Clips are defined in a separate entry as weapons can normally accept several different clips.
 
-##Reload Type
+# Reload Type
 Reload type is how the weapon is reloaded by the user. 
 
 * Front loaded - weapon can only accept one round from the front (Muskets, Cannons, RPG)
@@ -15,7 +15,7 @@ Reload type is how the weapon is reloaded by the user.
 * Clip -  weapon accept some kind of clip that contains any number of rounds (Most weapons)
 * Belt - same as a clip but has slightly different handling and will accept clips additional
 
-##Format
+# Format
 ```json 
 "gun": {
     "name": "translationName",
@@ -30,7 +30,7 @@ Reload type is how the weapon is reloaded by the user.
   }
 ```
 
-##Format Rendering
+# Format Rendering
 ```json 
 
 "render": {
@@ -43,7 +43,7 @@ states are different positions the weapon can be in for rendering. This can be 1
 
 See VoltzEngine wiki on how to implement states.
 
-###List of states
+## List of states
 * item.inventory
 * item.equipped
 * item.first
@@ -53,7 +53,7 @@ If any of these states is not provided a tempory render will be used.
 
 Keep in mind most of the state system only works with 3D models. However, 2D textures can still be used but include no customization such as scale, rotation, and position. 
 
-###List of sub-states
+## List of sub-states
 Add .gun.stateName to the end of any normal state
 * aimed or sighted - aimed, default is fire from the hip
 * empty - nothing loaded in the gun, chamber & clip
