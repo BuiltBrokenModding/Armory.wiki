@@ -1,14 +1,14 @@
 Welcome to the Armory wiki!
 
-##User
+## User
 Plz visit the actual wiki for users
 
-##Mod developer
+## Mod developer
 Bellow are some page that might help understand the internal working of the mod
 
 * TODO add pages
 
-##Content Developer
+## Content Developer
 Bellow are links for information on how to write json content files to load content into armory
 
 * [Basics](https://github.com/BuiltBrokenModding/Armory/wiki/Basics)
