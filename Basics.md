@@ -32,14 +32,15 @@ In order to load assets make a .jar file in the same format as mods use. Then in
 
 Format
 * content
-* ---yourName
+* ---yourName or modName
 * ------.json files
 * assets
+* ---yourName or modName
 * ------textures
 * --------- items
 * --------- blocks
-* --------- modles
-* ------modles
+* --------- models
+* ------models
 * --------- model files
 * ------lang
 * --------- lang files
